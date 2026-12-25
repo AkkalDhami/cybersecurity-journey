@@ -1,4 +1,10 @@
-# 1.4 — Security Controls
+---
+title: Security Controls
+description: Understand preventive, detective, and corrective security controls with technical, administrative, and physical examples.
+publishedAt: 2026-12-25
+---
+
+# 1.4 Security Controls
 
 ## 1. What Are Security Controls?
 

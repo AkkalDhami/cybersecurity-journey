@@ -1,3 +1,9 @@
+---
+title: Cybersecurity Basics
+description: Understand assets, threats, vulnerabilities, exploits, risks, attacks, and security controls.
+publishedAt: 2026-12-24
+---
+
 # 1.1 Cybersecurity Basics
 
 ## 1. What is Cybersecurity?

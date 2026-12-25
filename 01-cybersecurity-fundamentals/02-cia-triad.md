@@ -1,3 +1,9 @@
+---
+title: CIA Triad
+description: Confidentiality, Integrity, and Availability with practical real-world security examples.
+publishedAt: 2026-12-24
+---
+
 # 1.2 CIA Triad in Cybersecurity
 
 ## 1. Introduction
