@@ -1,5 +1,3 @@
-
-
 # Cybersecurity Basics
 
 ## 1. What is Cybersecurity?

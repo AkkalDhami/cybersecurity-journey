@@ -1,9 +1,6 @@
-# Day 01 — Introduction to Cybersecurity
+# 01 — Introduction to Cybersecurity
 
 Understand the basic concepts of cybersecurity and information security.
-
-**Date:** December 24, 2026
-
 
 ## Topics Covered
 
