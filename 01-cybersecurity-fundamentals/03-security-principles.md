@@ -1,6 +1,4 @@
-
-
-# Security Principles
+# 1.3 Security Principles
 
 Security principles are fundamental guidelines used to design, develop, and maintain secure systems and applications.
 

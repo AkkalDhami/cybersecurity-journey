@@ -1,4 +1,4 @@
-# CIA Triad in Cybersecurity
+# 1.2 CIA Triad in Cybersecurity
 
 ## 1. Introduction
 
