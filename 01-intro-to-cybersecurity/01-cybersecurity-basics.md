@@ -75,6 +75,7 @@ Protects essential services such as:
 Protects computer networks from unauthorized access, misuse, and attacks.
 
 Examples:
+
 - Firewalls.
 - Network monitoring.
 - Intrusion Detection Systems (IDS).
@@ -85,6 +86,7 @@ Examples:
 Protects software applications from vulnerabilities and attacks.
 
 Examples:
+
 - Preventing SQL injection.
 - Implementing proper authentication.
 - Enforcing authorization checks.
@@ -96,6 +98,7 @@ Examples:
 Protects cloud infrastructure, services, and stored information.
 
 Examples:
+
 - Securing AWS resources.
 - Managing cloud permissions.
 - Protecting cloud databases.
@@ -111,6 +114,7 @@ Protects devices such as:
 - Servers.
 
 Examples:
+
 - Antivirus software.
 - Endpoint Detection and Response (EDR).
 - Device encryption.
@@ -120,6 +124,7 @@ Examples:
 Focuses on investigating security incidents, identifying what happened, and helping organizations recover.
 
 Examples:
+
 - Investigating a compromised server.
 - Analyzing suspicious files.
 - Collecting digital evidence.
@@ -139,18 +144,18 @@ Examples:
 
 Understanding these terms is essential because they appear throughout cybersecurity.
 
-| Term | Definition |
-|---|---|
-| Asset | Something valuable that needs protection. |
-| Threat | Something capable of causing harm to a system. |
-| Vulnerability | A weakness in a system that could be exploited. |
-| Exploit | A technique or code used to take advantage of a vulnerability. |
-| Risk | The potential for harm or loss when a threat exploits a vulnerability. |
-| Attack | An attempt to compromise a system or its security. |
-| Attacker | A person or group attempting to compromise a system. |
-| Malware | Malicious software designed to harm, disrupt, or gain unauthorized access. |
-| Patch | An update that fixes bugs or security vulnerabilities. |
-| Security Breach | An incident in which security is compromised. |
+| Term            | Definition                                                                 |
+| --------------- | -------------------------------------------------------------------------- |
+| Asset           | Something valuable that needs protection.                                  |
+| Threat          | Something capable of causing harm to a system.                             |
+| Vulnerability   | A weakness in a system that could be exploited.                            |
+| Exploit         | A technique or code used to take advantage of a vulnerability.             |
+| Risk            | The potential for harm or loss when a threat exploits a vulnerability.     |
+| Attack          | An attempt to compromise a system or its security.                         |
+| Attacker        | A person or group attempting to compromise a system.                       |
+| Malware         | Malicious software designed to harm, disrupt, or gain unauthorized access. |
+| Patch           | An update that fixes bugs or security vulnerabilities.                     |
+| Security Breach | An incident in which security is compromised.                              |
 
 ### 4.1 Understanding the Difference
 
@@ -181,13 +186,13 @@ A threat actor is an individual or group that carries out, attempts, or facilita
 
 Common threat actors include:
 
-| Threat Actor | Common Motivation |
-|---|---|
-| Cybercriminals | Financial gain |
-| Hacktivists | Political or social causes |
-| Nation-state actors | Espionage and national interests |
-| Insider threats | Revenge, financial gain, or misuse of access |
-| Script kiddies | Experimentation, curiosity, or recognition |
+| Threat Actor        | Common Motivation                            |
+| ------------------- | -------------------------------------------- |
+| Cybercriminals      | Financial gain                               |
+| Hacktivists         | Political or social causes                   |
+| Nation-state actors | Espionage and national interests             |
+| Insider threats     | Revenge, financial gain, or misuse of access |
+| Script kiddies      | Experimentation, curiosity, or recognition   |
 
 Not every person who discovers a vulnerability is malicious. Security researchers also identify weaknesses to help organizations fix them.
 
@@ -229,17 +234,17 @@ Examples:
 
 ## 7. Common Types of Cyberattacks
 
-| Attack | Explanation |
-|---|---|
-| Phishing | Tricking people into revealing sensitive information. |
-| Malware | Using malicious software to harm or compromise systems. |
-| Ransomware | Encrypting or blocking access to data and demanding payment. |
-| Brute Force | Repeatedly trying possible passwords or credentials. |
-| SQL Injection | Manipulating database queries through unsafe input handling. |
-| Cross-Site Scripting (XSS) | Injecting malicious scripts into web pages viewed by other users. |
-| Man-in-the-Middle (MITM) | Intercepting or potentially manipulating communication between parties. |
-| Denial of Service (DoS) | Making a service unavailable to legitimate users. |
-| Distributed Denial of Service (DDoS) | Disrupting a service using traffic from multiple sources. |
+| Attack                               | Explanation                                                             |
+| ------------------------------------ | ----------------------------------------------------------------------- |
+| Phishing                             | Tricking people into revealing sensitive information.                   |
+| Malware                              | Using malicious software to harm or compromise systems.                 |
+| Ransomware                           | Encrypting or blocking access to data and demanding payment.            |
+| Brute Force                          | Repeatedly trying possible passwords or credentials.                    |
+| SQL Injection                        | Manipulating database queries through unsafe input handling.            |
+| Cross-Site Scripting (XSS)           | Injecting malicious scripts into web pages viewed by other users.       |
+| Man-in-the-Middle (MITM)             | Intercepting or potentially manipulating communication between parties. |
+| Denial of Service (DoS)              | Making a service unavailable to legitimate users.                       |
+| Distributed Denial of Service (DDoS) | Disrupting a service using traffic from multiple sources.               |
 
 These attacks can affect different security properties, including confidentiality, integrity, and availability.
 
@@ -288,19 +293,19 @@ Security controls are safeguards used to reduce security risks.
 
 ### Based on their purpose
 
-| Control | Purpose | Example |
-|---|---|---|
-| Preventive | Prevent incidents | Firewall, MFA |
-| Detective | Detect incidents | Monitoring, IDS |
+| Control    | Purpose                       | Example                     |
+| ---------- | ----------------------------- | --------------------------- |
+| Preventive | Prevent incidents             | Firewall, MFA               |
+| Detective  | Detect incidents              | Monitoring, IDS             |
 | Corrective | Fix or recover from incidents | Patching, restoring backups |
 
 ### Based on their nature
 
-| Control | Purpose | Example |
-|---|---|---|
-| Administrative | Policies and procedures | Security policies, employee training |
-| Technical | Technology-based protection | Encryption, firewalls |
-| Physical | Protect physical assets | Locks, CCTV, access cards |
+| Control        | Purpose                     | Example                              |
+| -------------- | --------------------------- | ------------------------------------ |
+| Administrative | Policies and procedures     | Security policies, employee training |
+| Technical      | Technology-based protection | Encryption, firewalls                |
+| Physical       | Protect physical assets     | Locks, CCTV, access cards            |
 
 ---
 
@@ -361,14 +366,14 @@ A useful framework is the NIST Cybersecurity Framework (CSF) 2.0.
 
 It contains six functions:
 
-| Function | Purpose |
-|---|---|
-| Govern | Establish cybersecurity strategy and responsibilities. |
-| Identify | Understand assets, risks, and vulnerabilities. |
-| Protect | Implement safeguards. |
-| Detect | Identify potential security incidents. |
-| Respond | Take action when incidents occur. |
-| Recover | Restore affected systems and services. |
+| Function | Purpose                                                |
+| -------- | ------------------------------------------------------ |
+| Govern   | Establish cybersecurity strategy and responsibilities. |
+| Identify | Understand assets, risks, and vulnerabilities.         |
+| Protect  | Implement safeguards.                                  |
+| Detect   | Identify potential security incidents.                 |
+| Respond  | Take action when incidents occur.                      |
+| Recover  | Restore affected systems and services.                 |
 
 ### Example: Responding to a Compromised Account
 
@@ -381,34 +386,38 @@ It contains six functions:
 
 ---
 
-
-
 ## 13. Three Types of Security Controls
 
 Security controls are safeguards used to protect systems and reduce security risks.
 
 ### 1. Preventive Controls
+
 **Purpose:** Stop security incidents before they happen.
 
 Examples:
+
 - Firewall
 - Multi-Factor Authentication (MFA)
 - Strong password policies
 - Access control
 
 ### 2. Detective Controls
+
 **Purpose:** Identify security incidents when they happen or after they happen.
 
 Examples:
+
 - Security monitoring
 - Intrusion Detection Systems (IDS)
 - Audit logs
 - Suspicious activity alerts
 
 ### 3. Corrective Controls
+
 **Purpose:** Fix problems and restore systems after a security incident.
 
 Examples:
+
 - Applying security patches
 - Restoring backups
 - Removing malware
@@ -416,11 +425,11 @@ Examples:
 
 ### Quick Comparison
 
-| Control | Main Purpose |
-|---|---|
-| Preventive | Stop it |
-| Detective | Find it |
-| Corrective | Fix it |
+| Control    | Main Purpose |
+| ---------- | ------------ |
+| Preventive | Stop it      |
+| Detective  | Find it      |
+| Corrective | Fix it       |
 
 **Remember:** Stop → Detect → Correct.
 
