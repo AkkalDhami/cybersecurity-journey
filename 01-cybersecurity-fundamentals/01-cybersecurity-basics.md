@@ -4,7 +4,7 @@ description: Understand assets, threats, vulnerabilities, exploits, risks, attac
 publishedAt: 2026-12-24
 ---
 
-# 1.1 Cybersecurity Basics
+# Cybersecurity Basics
 
 ## 1. What is Cybersecurity?
 

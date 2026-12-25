@@ -4,7 +4,7 @@ description: Understand preventive, detective, and corrective security controls 
 publishedAt: 2026-12-25
 ---
 
-# 1.4 Security Controls
+# Security Controls
 
 ## 1. What Are Security Controls?
 

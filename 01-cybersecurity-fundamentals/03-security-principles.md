@@ -4,7 +4,7 @@ description: Least privilege, defense in depth, zero trust, separation of duties
 publishedAt: 2026-12-24
 ---
 
-# 1.3 Security Principles
+# Security Principles
 
 Security principles are fundamental guidelines used to design, develop, and maintain secure systems and applications.
 
