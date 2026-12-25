@@ -4,6 +4,8 @@ description: Understand identity verification, access permissions, access contro
 publishedAt: 2026-12-25
 ---
 
+# Authentication and Authorization
+
 ## 1. What Are Authentication and Authorization?
 
 - **Authentication (AuthN):** verifies *who you are*.
