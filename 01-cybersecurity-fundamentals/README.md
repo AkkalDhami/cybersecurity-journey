@@ -1,4 +1,4 @@
-# 01 — Cybersecurity Fundamentals
+# 01. Cybersecurity Fundamentals
 
 Understand the basic concepts of cybersecurity and information security.
 
@@ -9,3 +9,4 @@ Understand the basic concepts of cybersecurity and information security.
 3. [Security Principles](./03-security-principles.md)
 4. [Security Controls](./04-security-controls.md)
 5. [Authentication & Authorization](./05-authentication-and-authorization.md)
+6. [Cryptography Fundamentals](./06-cryptography-fundamentals.md)
