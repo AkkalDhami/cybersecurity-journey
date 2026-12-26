@@ -4,6 +4,8 @@ description: Confidentiality, Integrity, and Availability with practical real-wo
 publishedAt: 2026-12-24
 ---
 
+> For more details, quizzes, demos, and illustrations, visit the [website version](https://www.akkal.com.np/docs/cybersecurity/module-01/cia-triad).
+
 # CIA Triad in Cybersecurity
 
 ## 1. Introduction

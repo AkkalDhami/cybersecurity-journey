@@ -4,6 +4,8 @@ description: Understand preventive, detective, and corrective security controls 
 publishedAt: 2026-12-25
 ---
 
+> For more details, quizzes, demos, and illustrations, visit the [website version](https://www.akkal.com.np/docs/cybersecurity/module-01/security-controls).
+
 # Security Controls
 
 ## 1. What Are Security Controls?

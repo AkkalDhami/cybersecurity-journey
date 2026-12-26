@@ -4,6 +4,8 @@ description: Understand identity verification, access permissions, access contro
 publishedAt: 2026-12-25
 ---
 
+> For more details, quizzes, demos, and illustrations, visit the [website version](https://www.akkal.com.np/docs/cybersecurity/module-01/authentication-and-authorization).
+
 # Authentication and Authorization
 
 ## 1. What Are Authentication and Authorization?

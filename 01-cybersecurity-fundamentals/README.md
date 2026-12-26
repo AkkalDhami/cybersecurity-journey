@@ -2,6 +2,8 @@
 
 Understand the basic concepts of cybersecurity and information security.
 
+> For interactive content including **quizzes, demos, and illustrations**, visit the [website version](https://www.akkal.com.np/docs/cybersecurity/module-01).
+
 ## Topics Covered
 
 1. [Cybersecurity Basics](./01-cybersecurity-basics.md)
