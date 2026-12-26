@@ -4,6 +4,8 @@ description: Least privilege, defense in depth, zero trust, separation of duties
 publishedAt: 2026-12-24
 ---
 
+> For more details, quizzes, demos, and illustrations, visit the [website version](https://www.akkal.com.np/docs/cybersecurity/module-01/security-principles).
+
 # Security Principles
 
 Security principles are fundamental guidelines used to design, develop, and maintain secure systems and applications.

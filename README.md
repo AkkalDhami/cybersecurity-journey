@@ -6,6 +6,8 @@ A structured, beginner-friendly learning path for understanding and applying cyb
 
 This repository is organized into progressive modules that build from foundational concepts toward practical cybersecurity skills. Each module contains dedicated lessons with explanations, examples, and self-assessment questions.
 
+> For interactive content including **quizzes, demos, and illustrations**, visit the [website version](https://www.akkal.com.np/cybersecurity/).
+
 ## Modules
 
 ### [01. Cybersecurity Fundamentals](./01-cybersecurity-fundamentals)
