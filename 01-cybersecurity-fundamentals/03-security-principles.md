@@ -1,7 +1,7 @@
 ---
 title: Security Principles
 description: Least privilege, defense in depth, zero trust, separation of duties, and fail-safe defaults.
-publishedAt: 2026-12-24
+publishedAt: 2026-12-25
 ---
 
 > For more details, quizzes, demos, and illustrations, visit the [website version](https://www.akkal.com.np/docs/cybersecurity/module-01/security-principles).
