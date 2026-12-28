@@ -1,7 +1,6 @@
 ---
 title: Common Security Threats and Attacks
 description: Malware, phishing, brute force, social engineering, insider threats, and denial-of-service concepts.
-publishedAt: 2026-12-28
 ---
 
 > For more details, quizzes, demos, and illustrations, visit the [website version](https://www.akkal.com.np/docs/cybersecurity/module-01/security-threats-and-attacks).

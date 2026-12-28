@@ -1,5 +1,7 @@
 # 01. Cybersecurity Fundamentals
 
+> **Duration:** Week 1 · 7 Days (one lesson per day)
+
 Understand the basic concepts of cybersecurity and information security.
 
 > For interactive content including **quizzes, demos, and illustrations**, visit the [website version](https://www.akkal.com.np/docs/cybersecurity/module-01).
