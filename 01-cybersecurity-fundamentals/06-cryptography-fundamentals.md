@@ -1,7 +1,6 @@
 ---
 title: Cryptography Fundamentals
 description: Hashing, encryption, decryption, digital signatures, symmetric encryption, and asymmetric encryption.
-publishedAt: 2026-12-27
 ---
 
 > For more details, quizzes, demos, and illustrations, visit the [website version](https://www.akkal.com.np/docs/cybersecurity/module-01/cryptography-fundamentals).

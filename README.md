@@ -12,6 +12,8 @@ This repository is organized into progressive modules that build from foundation
 
 ### [01. Cybersecurity Fundamentals](./01-cybersecurity-fundamentals)
 
+> **Duration:** Week 1 · 7 Days (one lesson per day)
+
 Understand the basic concepts of cybersecurity and information security.
 
 Lessons:
@@ -22,6 +24,7 @@ Lessons:
 4. [Security Controls](./01-cybersecurity-fundamentals/04-security-controls.md)
 5. [Authentication & Authorization](./01-cybersecurity-fundamentals/05-authentication-and-authorization.md)
 6. [Cryptography Fundamentals](./01-cybersecurity-fundamentals/06-cryptography-fundamentals.md)
+7. [Common Security Threats and Attacks](./01-cybersecurity-fundamentals/07-security-threats-and-attacks.md)
 
 ## How to Use This Repository
 

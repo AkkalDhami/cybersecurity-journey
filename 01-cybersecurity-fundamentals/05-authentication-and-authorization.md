@@ -1,7 +1,6 @@
 ---
 title: Authentication and Authorization
 description: Understand identity verification, access permissions, access control, and the principle of least privilege.
-publishedAt: 2026-12-26
 ---
 
 > For more details, quizzes, demos, and illustrations, visit the [website version](https://www.akkal.com.np/docs/cybersecurity/module-01/authentication-and-authorization).
