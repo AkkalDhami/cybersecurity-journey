@@ -15,3 +15,4 @@ Understand the basic concepts of cybersecurity and information security.
 5. [Authentication & Authorization](./05-authentication-and-authorization.md)
 6. [Cryptography Fundamentals](./06-cryptography-fundamentals.md)
 7. [Common Security Threats and Attacks](./07-security-threats-and-attacks.md)
+8. [Quick Recap](./08-quick-recap.md)

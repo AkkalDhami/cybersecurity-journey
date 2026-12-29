@@ -99,6 +99,8 @@ app.get("/invoices/:id", requireAuth, async (req, res) => {
 
 This flaw is called **IDOR** (or **BOLA** in APIs). Returning `404` also avoids revealing that the invoice exists.
 
+> Insecure Direct Object Reference (IDOR) is an access control vulnerability where attackers manipulate object identifiers to reach unauthorized data
+
 ## 8. Common Mistakes
 
 - Hiding a button in the UI but not checking permission on the server.
