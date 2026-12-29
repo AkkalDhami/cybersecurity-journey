@@ -1,8 +1,9 @@
 ---
 title: Module 01 Quick Recap
 description: Revise every core concept from Cybersecurity Fundamentals in one place.
-publishedAt: 2026-12-26
 ---
+
+> For more details, quizzes, demos, and illustrations, visit the [website version](https://www.akkal.com.np/docs/cybersecurity/module-01/quick-recap).
 
 > Know what you protect, what can harm it, and which control reduces the risk.
 
