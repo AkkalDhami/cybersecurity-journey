@@ -25,6 +25,7 @@ Lessons:
 5. [Authentication & Authorization](./01-cybersecurity-fundamentals/05-authentication-and-authorization.md)
 6. [Cryptography Fundamentals](./01-cybersecurity-fundamentals/06-cryptography-fundamentals.md)
 7. [Common Security Threats and Attacks](./01-cybersecurity-fundamentals/07-security-threats-and-attacks.md)
+8. [Quick Recap](./08-quick-recap.md)
 
 ## How to Use This Repository
 
