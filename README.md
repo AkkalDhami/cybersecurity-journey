@@ -12,11 +12,12 @@ This repository is organized into progressive modules that build from foundation
 
 ### [01. Cybersecurity Fundamentals](./01-cybersecurity-fundamentals)
 
-> **Duration:** Week 1 · 7 Days (one lesson per day)
+> **Duration:** Week 1 · 7 Days
 
 Understand the basic concepts of cybersecurity and information security.
 
-Lessons:
+<details>
+<summary>Lessons:</summary>
 
 1. [Cybersecurity Basics](./01-cybersecurity-fundamentals/01-cybersecurity-basics.md)
 2. [CIA Triad](./01-cybersecurity-fundamentals/02-cia-triad.md)
@@ -26,6 +27,21 @@ Lessons:
 6. [Cryptography Fundamentals](./01-cybersecurity-fundamentals/06-cryptography-fundamentals.md)
 7. [Common Security Threats and Attacks](./01-cybersecurity-fundamentals/07-security-threats-and-attacks.md)
 8. [Quick Recap](./08-quick-recap.md)
+</details>
+
+
+### [02. Networking Fundamentals](./02-networking-fundamentals)
+
+> **Duration:** Week 1 · 7 Days
+
+Understand how computers communicate, how networks operate, and how network protocols affect security.
+
+<details>
+<summary>Lessons:</summary>
+
+1. [Networking Basics](./01-networking-basics.md)
+
+</details>
 
 ## How to Use This Repository
 
