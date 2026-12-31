@@ -3,6 +3,8 @@ title: OSI Model
 description: Understand all seven OSI layers, their responsibilities, protocols, and security relevance.
 ---
 
+> For more details, quizzes, demos, and illustrations, visit the [website version](https://www.akkal.com.np/docs/cybersecurity/module-02/osi-model).
+
 ## 1. Seven Layers
 
 The OSI model splits communication into seven jobs.
