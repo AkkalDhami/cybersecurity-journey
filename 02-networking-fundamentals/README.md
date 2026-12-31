@@ -9,3 +9,4 @@ Understand how computers communicate, how networks operate, and how network prot
 ## Topics Covered
 
 1. [Networking Basics](./01-networking-basics.md)
+2. [OSI Model](./02-osi-model.md)
